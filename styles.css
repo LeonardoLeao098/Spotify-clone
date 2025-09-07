@@ -1,0 +1,337 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.container {
+  margin-top: 20px;
+  display: flex;
+  height: 842px;
+}
+
+.main-side {
+  height: 800px;
+}
+
+.logo {
+  display: flex;
+  width: 50px;
+}
+
+.nav-logo i {
+  padding-top: 4px;
+  padding-left: 20px;
+  font-size: 30px;
+}
+
+.sidebar {
+  width: 300px;
+  height: 766px;
+  margin-top: 25px;
+  background-color: #121212;
+  border-radius: 10px;
+  padding: 24px 12px 90px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nav-library {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-library i,
+.nav-library p {
+  color: #b7b3b6;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-playlist {
+  margin-top: 10px;
+}
+
+.nav-playlist,
+.nav-podcast {
+  background-color: #242424;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.nav-playlist h5,
+.nav-podcast h5 {
+  padding-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.nav-playlist button,
+.nav-podcast button {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.5s;
+}
+
+.nav-playlist button:hover,
+.nav-podcast button:hover {
+  transform: scale(1.03);
+  background-color: #dfdddd;
+}
+
+.nav-playlist p,
+.nav-podcast p {
+  font-size: 12px;
+}
+
+.nav-footer a {
+  color: #b7b3b6;
+  text-decoration: none;
+  font-size: 12px;
+  margin-right: 12px;
+  margin-bottom: 8px;
+}
+
+.nav-footer a:hover {
+  text-decoration: underline;
+}
+
+.nav-footer {
+  margin-top: 205px;
+}
+
+.nav-lang-button {
+  background-color: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  border-radius: 20px;
+  padding: 8px;
+  margin-top: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 180px;
+  margin-left: 10px;
+  transition: transform 0.5s, background-color 0.3s;
+}
+
+.nav-lang-button:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05); /* aumenta o hover com % */
+}
+
+main {
+  padding: 0px 24px 10px 15px;
+  height: 850px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.main-search {
+  display: flex;
+  gap: 10px;
+  margin-left: 300px;
+}
+
+.home-button button {
+  border: none;
+  color: #b7b3b6;
+  padding: 8px 10px 6px 10px;
+  border-radius: 50%;
+  background-color: #242424;
+}
+
+.search-bar {
+  background-color: #242424;
+  padding: 8px 16px;
+  border-radius: 20px;
+  width: 450px;
+  margin-bottom: 15px;
+}
+
+.search-bar input {
+  background-color: transparent;
+  color: #b7b3b6;
+  font-weight: 600;
+  border: none;
+  margin-left: 5px;
+  outline: none;
+}
+
+.top {
+  display: flex;
+  gap: 120px;
+  height: 57px;
+}
+
+.main-buttons {
+  display: flex;
+}
+
+.main-buttons svg {
+  vertical-align: middle;
+  margin-left: 10px;
+  margin-bottom: 1px;
+}
+
+.main-buttons header {
+  margin-top: 10px;
+  margin-left: 5px;
+  height: 30px;
+  color: #b7b3b6;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.5s;
+}
+
+.main-buttons header:hover {
+  transform: scale(1.05);
+  color: #fff;
+}
+
+.main-buttons h5 {
+  height: 10px;
+  margin-top: 9px;
+  margin-left: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #b7b3b6;
+}
+
+.main-buttons h5:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.top-buttons {
+  display: flex;
+  gap: 15px;
+  font-size: normal;
+  font-weight: bold;
+  color: #b7b3b6;
+  margin-top: 10px;
+}
+
+.top-buttons p:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.divider {
+  border-right: 1px solid #fff;
+  height: 25px;
+}
+
+.top-buttons i {
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.main-buttons button {
+  margin-top: 3px;
+  margin-left: 20px;
+  height: 40px;
+  border: none;
+  border-radius: 20px;
+  width: 100px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.5s;
+}
+
+.main-buttons button:hover {
+  transform: scale(1.05);
+  background-color: #dfdddd;
+}
+
+.artists-grid,
+.albums-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.artist-card,
+.album-card {
+  background-color: transparent;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.5s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.artist-card:hover,
+.album-card:hover {
+  background-color: #181818;
+}
+
+.artist-card img,
+.album-card img {
+  width: 100%;
+  border-radius: 50%; /* arredonda o elemento*/
+  max-height: 70%;
+}
+
+.artist-card p,
+.album-card p {
+  color: #b7b3b6;
+}
+
+.content {
+  margin-top: 3px;
+  padding: 15px 32px;
+  background-color: #121212;
+  border-radius: 12px;
+}
+
+.content h2 {
+  width: 230px;
+}
+
+.content h2:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.bottom-bar {
+  height: 70px;
+  width: fit-content;
+  display: flex;
+  gap: 800px;
+  background: linear-gradient(to right, #af2896, #509bf5);
+  padding: 13px 20px;
+}
+
+.bb button {
+  padding: 13px 30px;
+  border: none;
+  border-radius: 40px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.5s;
+}
+
+.bb button:hover {
+  background-color: #dfdddd;
+  transform: scale(1.05);
+}
